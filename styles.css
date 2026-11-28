@@ -1,0 +1,143 @@
+/* STYLESHEET - S.T. PRINTCRAFT */
+
+/*COLOR PALETTE */
+:root {
+    --cream: #F5EBDD;
+    --charcoal: #292929;
+    --teal: #438C83;
+    --terracotta: #D97955;
+    --heading-font: "Fraunces", serif;
+    --body-font: "Montserrat", sans-serif;
+}
+
+
+/*header styles*/
+#socialmedia {
+   background-color: #438C83;
+   color:#F5EBDD;
+   font-size:14px;
+    height: 36px;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--body-font);
+    font-weight: bold;
+}
+
+
+#branding {
+    background-color: #292929;
+    height: 55px;
+    color:#F5EBDD;
+    display: flex;
+    width: 100%;
+    padding: 20px;
+    gap: 20px;
+    align-items: center;
+}
+
+#branding-text {
+    align-items: center;
+    font-family: var(--heading-font);
+}
+
+#branding-text p {
+    margin-top: -20px;
+    font-family: var(--body-font);
+}
+
+#logo {
+    height: 160px;
+    width: 160px;
+    margin-top: 20px;
+}
+
+/*Navigation Styles*/
+
+#branding nav a {
+    color: #F5EBDD;
+    text-decoration: none;
+    font-size: 14px;
+    font-family: var(--body-font);
+    font-weight: bold;
+}
+
+#branding nav {
+    display: flex;
+    align-items: center;
+    gap: 75px;
+    margin-left: 70px;
+}
+
+.dropdown {
+    position:relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #438C83;
+    width: 140px;
+}
+
+.fa-chevron-down {
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    display: block;
+}
+
+#cart {
+    margin-left: 85px;
+}
+
+/*Body Styles*/
+
+body {
+    background-color: #F5EBDD;
+    color:#292929;
+    margin: 0px;
+    padding: 0px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+body p {
+    font-family: var(--body-font);
+}
+
+body h1, h6 {
+    font-family: var(--heading-font);
+}
+
+
+/*Footer Styles*/
+
+footer {
+    background-color: #292929;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: auto;
+}
+
+#copywright {
+    color:#D97955;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+.fa-user {
+    color:#D97955;
+    margin-right: 40px;
+}
