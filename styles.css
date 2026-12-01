@@ -70,6 +70,13 @@
     margin-left: 70px;
 }
 
+#branding nav a:hover {
+    text-decoration: underline;
+    text-decoration-color: #D97955;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+}
+
 .dropdown {
     position:relative;
 }
@@ -79,8 +86,28 @@
     position: absolute;
     top: 100%;
     left: 0;
-    background-color: #438C83;
     width: 140px;
+}
+
+#branding nav .dropdown-content a {
+    font-weight: 400;
+    font-size: 12px;
+    color:#D97955;
+    background-color:#292929;
+    padding: 4px 12px;
+}
+
+.dropdown-content a {
+    border: 1px solid #292929;
+    display: block;
+    justify-content: center;
+    align-items: center;
+}
+
+#branding nav .dropdown-content a:hover {
+    background-color:#438C83;
+    color: var(--cream);
+    padding: 1px;
 }
 
 .fa-chevron-down {
@@ -92,12 +119,8 @@
     display: block;
 }
 
-.dropdown-content a {
-    display: block;
-}
-
 #cart {
-    margin-left: 85px;
+    margin-left: 40px;
 }
 
 /*Body Styles*/
@@ -120,6 +143,22 @@ body h1, h6 {
     font-family: var(--heading-font);
 }
 
+#intro {
+    margin-top: 45px;
+    margin-left: 30px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+h6 {
+    color:#438C83;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 0px;
+    padding: 0px;
+}
 
 /*Footer Styles*/
 
